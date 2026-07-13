@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FURNITUR - Your Future Interior</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo" id="nav-logo">
+                <h2>FURNITUR<span>™</span></h2>
+                <small>YOUR FUTURE INTERIOR</small>
+            </div>
+            <div class="search-bar-container">
+                <i class="fa fa-search search-icon"></i>
+                <input type="text" id="search-input" placeholder="Search something...">
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="active-link" id="link-home">HOME</a>
+                <a href="#" id="link-shop">SHOP</a>
+                <a href="#">BLOG</a>
+                <a href="#">ABOUT US</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#" id="link-login"><i class="fa-regular fa-heart"></i> LOVE</a>
+                <a href="#" id="link-cart" class="cart-btn">
+                    <i class="fa-solid fa-bag-shopping"></i> CART 
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        
+        <section id="view-shop" class="view-section">
+            <div class="hero-banner">
+                <div class="hero-text">
+                    <p>WELCOME TO OUR</p>
+                    <h1>FUNITURE GALLERY</h1>
+                    <p class="sub">BROWSE OUR SELECTIONS</p>
+                </div>
+            </div>
+
+            <div class="shop-layout">
+                <aside class="sidebar">
+                    <div class="filter-group">
+                        <h3>CATEGORY</h3>
+                        <ul class="category-list">
+                            <li class="active-cat" data-category="all">All Products</li>
+                            <li data-category="chair">Chair</li>
+                            <li data-category="sofa">Sofa</li>
+                            <li data-category="lamp">Lamp</li>
+                            <li data-category="clock">Clock</li>
+                            <li data-category="table">Table</li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <div class="products-column">
+                    <div class="results-header">
+                        <span id="results-count">RESULT FOR "FURNITURE"</span>
+                        <div class="view-sort">
+                            <span class="badge-sale">ON SALE</span>
+                            <select id="sort-select">
+                                <option value="default">Default Sort</option>
+                                <option value="low-high">Price: Low to High</option>
+                                <option value="high-low">Price: High to Low</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="products-grid" id="products-grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="view-detail" class="view-section hidden">
+            <div class="detail-container" id="detail-container">
+                </div>
+        </section>
+
+        <section id="view-cart" class="view-section hidden">
+            <div class="cart-page-container">
+                <div class="cart-header-steps">
+                    <div class="step active"><span>1</span> CART</div>
+                    <div class="step"><span>2</span> INFO</div>
+                    <div class="step"><span>3</span> PAYMENT</div>
+                </div>
+                
+                <h2 class="section-title">SHOPPING CART</h2>
+                
+                <div class="cart-content-layout">
+                    <div class="cart-items-list" id="cart-items-list">
+                        </div>
+                    
+                    <div class="order-summary-card">
+                        <h3>ORDER SUMMARY</h3>
+                        <hr>
+                        <div class="summary-row">
+                            <span>Price</span>
+                            <span id="summary-subtotal">$0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Discount</span>
+                            <span class="discount-text">-$0.00</span>
+                        </div>
+                        <hr>
+                        <div class="summary-row total-row">
+                            <span>Total Price</span>
+                            <span id="summary-total">$0.00</span>
+                        </div>
+                        <button class="btn-checkout" id="btn-checkout">PROCEED TO CHECKOUT</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="view-login" class="view-section hidden">
+            <div class="login-page-container">
+                <div class="login-form-side">
+                    <h2>REGISTER TO FURNITUR</h2>
+                    <p class="subtitle">GET MONTHLY VOUCHER WITH JUST ONE CLICK!</p>
+                    
+                    <form id="register-form" onsubmit="event.preventDefault();">
+                        <h3>YOUR INFORMATION</h3>
+                        <p class="login-alt">You already have an account? <a href="#">Sign in here</a></p>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Your name</label>
+                                <input type="text" required>
+                            </div>
+                            <div class="form-group">
+                                <label>E-mail</label>
+                                <input type="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Phone number</label>
+                            <input type="tel" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Password</label>
+                                <input type="password" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Reset Password</label>
+                                <input type="password" required>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit-reg">Create an account</button>
+                    </form>
+                </div>
+                <div class="login-promo-side">
+                    <div class="promo-badge">HOT</div>
+                    <h2>DISCOUNT 25% FOR NEW MEMBER</h2>
+                    <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=500&q=80" alt="Promo Lamp">
+                </div>
+            </div>
+        </section>
+
+        <section class="trust-badges-section">
+            <h2 class="badge-title">WHY CHOOSE US?</h2>
+            <div class="badges-grid">
+                <div class="badge-card">
+                    <i class="fa-solid fa-earth-americas"></i>
+                    <h4>GLOBAL DELIVERY</h4>
+                    <p>Experience hassle-free shipping with our trusted global logistics network.</p>
+                </div>
+                <div class="badge-card">
+                    <i class="fa-solid fa-box"></i>
+                    <h4>FREE SHIPPING</h4>
+                    <p>Free delivery options automatically applied to qualified structural purchases.</p>
+                </div>
+                <div class="badge-card">
+                    <i class="fa-solid fa-headset"></i>
+                    <h4>24/7 SUPPORTING</h4>
+                    <p>Shop with ultimate confidence knowing our expert agents are ready round-the-clock.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>CUSTOMER SERVICE</h4>
+                <ul>
+                    <li><a href="#">Help & FAQs</a></li>
+                    <li><a href="#">Return & Refund</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>COMPANY</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>HELP CENTER</h4>
+                <ul>
+                    <li><a href="#">Order Tracking</a></li>
+                    <li><a href="#">Warranty Details</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <div class="footer-bottom">
+            <p>Furnitur © Copyright 2026, Inc. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
